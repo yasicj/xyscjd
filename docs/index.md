@@ -8,7 +8,8 @@ description: 本文针对2026年最新版雅思学术类（IELTS Academic）成�
 
 在全球留学、移民及跨境就业的浪潮中，**雅思考试（IELTS）** 的权威地位始终不可动摇。作为向全球各大院校和移民局证明英语能力的核心凭证，雅思成绩单（Test Report Form, 简称 TRF）的版式变化与真伪辨识，一直受到广大考生和用人单位的高度关注。
 
-<img width="565" height="800" alt="雅思成绩单样本（2026新版雅思成绩单样式图片" src="https://github.com/user-attachments/assets/e2efbf3f-4cd6-47ed-996a-ffc0d8b4a3dc" />
+<img width="765" height="1024" alt="yasi" src="https://github.com/user-attachments/assets/372403e7-5863-486a-bc6b-7b94aba968d5" />
+
 
 
 本文将结合 2026 年最新版雅思学术类（IELTS Academic）成绩单真实样本，对最新版成绩单的**版式设计、核心表格内容、防伪校验机制**进行全方位、深度的专业全景剖析。
